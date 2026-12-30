@@ -1,11 +1,11 @@
-# Last run: 2026-12-29 23:38 UTC
+# Last run: 2026-12-30 06:25 UTC
 
 ## Result
 
-- LACY: no GTA broadcast found among the 5 newest (live: True)
+- LACY: no GTA broadcast found among the 5 newest (live: False)
 - KAI CENAT: no GTA broadcast found among the 5 newest (live: False)
 
 ## Errors and warnings
 
-- `WARNING: [twitch:vod] 2972493901: Unable to download JSON metadata: HTTP Error 403: Forbidden`
+- `ERROR: [twitch:stream] lacy: The channel is not currently live`
 - `ERROR: [twitch:stream] kaicenat: The channel is not currently live`
